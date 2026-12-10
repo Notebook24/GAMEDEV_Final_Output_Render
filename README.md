@@ -84,10 +84,3 @@ Adjust folder names above to match your project if they differ.
 
 - Bark and rock textures: [Poly Haven](https://polyhaven.com) (CC0)
 - Tree geometry: Unity Tree Creator
-- Walking audio: [add source and link]
-- Leaf textures: [add source]
-
-## Documents
-
-- Technical design document: `Technical_Design_Document.docx`
-- Showcase video: [add link]
