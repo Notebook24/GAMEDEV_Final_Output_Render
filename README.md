@@ -71,8 +71,6 @@ Assets/
   Textures/     Bark and rock textures
 ```
 
-Adjust folder names above to match your project if they differ.
-
 ## Key Scripts
 
 - `MagicTreeEffects.cs`: builds the canopy point lights and the falling and orbiting particle systems from the tree's bounds.
